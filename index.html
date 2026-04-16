@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>基坑工程监测项目规范要求汇总</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        body {
+            background-color: #f6f8fa;
+            color: #24292f;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #1f2328;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 2rem;
+        }
+        .intro {
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: #1f2328;
+            border-bottom: 2px solid #2ea44f;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e1e4e8;
+        }
+        th {
+            background-color: #f6f8fa;
+            font-weight: 600;
+            color: #24292f;
+        }
+        tr:hover {
+            background-color: #f6f8fa;
+        }
+        .note {
+            font-size: 0.9rem;
+            color: #656d76;
+            margin-top: 10px;
+        }
+        @media (max-width: 768px) {
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>基坑工程监测项目规范要求汇总</h1>
+
+    <div class="intro">
+        <p>本汇总依据现行国家标准《建筑基坑工程监测技术标准》（GB 50497-2019）及相关行业、地方环保标准整理，涵盖基坑工程常用监测项目的监测点布置（使用数量要求）、监测频率及规范依据，可用于基坑监测方案编制、现场施工管控参考。</p>
+        <p class="note">注：当出现监测值预警、变形速率加快、不良地质、异常天气等情况时，所有监测项目均应加密监测频率，必要时实施24小时实时跟踪监测。</p>
+    </div>
+
+    <div class="section-title">通用仪器监测频率基准</div>
+    <p>大部分基坑支护及环境监测项目的监测频率，需根据基坑安全等级及施工阶段动态调整，基准要求如下：</p>
+    <table>
+        <thead>
+            <tr>
+                <th>基坑安全等级</th>
+                <th>施工阶段</th>
+                <th>开挖深度 h ≤ H/3</th>
+                <th>H/3 < h ≤ 2H/3</th>
+                <th>2H/3 < h ≤ H</th>
+                <th>底板浇筑后 7~14d</th>
+                <th>底板浇筑后 14~28d</th>
+                <th>底板浇筑后 >28d</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>一级</td>
+                <td>监测频率</td>
+                <td>1次/1d</td>
+                <td>1次/1d</td>
+                <td>1次/1d</td>
+                <td>1次/2d</td>
+                <td>1次/3d</td>
+                <td>1次/7d</td>
+            </tr>
+            <tr>
+                <td>二级</td>
+                <td>监测频率</td>
+                <td>1次/2d</td>
+                <td>1次/1d</td>
+                <td>1次/1d</td>
+                <td>1次/3d</td>
+                <td>1次/7d</td>
+                <td>1次/10d</td>
+            </tr>
+            <tr>
+                <td>三级</td>
+                <td>监测频率</td>
+                <td>1次/3d</td>
+                <td>1次/2d</td>
+                <td>1次/1d</td>
+                <td>1次/7d</td>
+                <td>1次/10d</td>
+                <td>1次/15d</td>
+            </tr>
+        </tbody>
+    </table>
+    <p class="note">注：h为当前开挖深度，H为基坑设计深度；支撑拆除阶段3d内监测频率加密为1次/d；三级基坑可适当降低频率，宜测/可测项目频率可适当放宽。</p>
+
+    <div class="section-title">各监测项目详细要求</div>
+    <table>
+        <thead>
+            <tr>
+                <th>监测项/设备</th>
+                <th>监测对象</th>
+                <th>监测点布置（使用数量要求）</th>
+                <th>监测频率</th>
+                <th>规范依据</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>轴力计</td>
+                <td>支撑轴力（钢/混凝土支撑）</td>
+                <td>1. 每层支撑监测点不少于3个，竖向位置宜保持一致；<br>2. 优先布置在设计内力较大、基坑阳角处或核心控制杆件上；<br>3. 钢支撑监测点选在端头或两支点间1/3部位，混凝土支撑选在两支点间1/3部位，避开节点。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.4</td>
+            </tr>
+            <tr>
+                <td>扬尘监测系统</td>
+                <td>施工现场扬尘污染（PM2.5/PM10/TSP）</td>
+                <td>1. 点状工程：0.5万㎡以下≥1个，0.5-1万㎡≥2个，1-10万㎡每增3万㎡增设1个；<br>2. 线状工程：5km以下≥1个，5km以上每5km增设1个；<br>3. 每个车辆主出入口需单独布设监测点；<br>4. 场界四侧、周边敏感区、土方作业区按需补充布设。</td>
+                <td>在线监测实时上传数据；手工监测施工期每2-4h1次，非高峰期每3日1次，大风/重污染天气加密</td>
+                <td>各地扬尘防治标准、智慧工地建设规范</td>
+            </tr>
+            <tr>
+                <td>裂缝监测</td>
+                <td>周边建筑裂缝、地表裂缝</td>
+                <td>1. 选择有代表性的裂缝布设监测点；<br>2. 每条观测裂缝至少布设2个监测点，分别设置在裂缝最宽处及末端；<br>3. 原有裂缝增大或出现新裂缝时，及时增设监测点。</td>
+                <td>开挖期每日1次，正常阶段执行通用频率，异常情况加密</td>
+                <td>GB 50497-2019 5.3.6</td>
+            </tr>
+            <tr>
+                <td>全站仪</td>
+                <td>围护墙/边坡顶部水平、竖向位移</td>
+                <td>1. 沿基坑周边布置，基坑侧边中部、阳角处、邻近被保护对象处优先布设；<br>2. 监测点水平间距不宜大于20m，基坑每侧边监测点数目不宜少于3个；<br>3. 水平与竖向位移监测点可共用。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.1</td>
+            </tr>
+            <tr>
+                <td>倾角监测（倾角计）</td>
+                <td>围护墙倾斜、邻近建构筑物倾斜</td>
+                <td>1. 围护墙倾斜监测点可与顶部位移监测点共点，间距≤20m，每边不少于3个；<br>2. 建筑倾斜监测每栋建筑至少布设2个监测点，布置在建筑角部。</td>
+                <td>正常阶段1次/周，施工期与沉降监测同步，预警时1次/日，异常情况加密</td>
+                <td>GB 50497-2019、JGJ 8《建筑变形测量规范》</td>
+            </tr>
+            <tr>
+                <td>静力水准</td>
+                <td>高精度竖向位移（沉降/隆起）</td>
+                <td>与竖向位移监测点布设要求一致，间距≤20m，每边不少于3个，可实现自动化高精度沉降监测。</td>
+                <td>执行通用监测频率，自动化监测可提高采集频率</td>
+                <td>GB 50497-2019 5.2.1</td>
+            </tr>
+            <tr>
+                <td>GNSS监测</td>
+                <td>水平/竖向位移（自动化监测）</td>
+                <td>与位移监测点布设要求一致，间距≤20m，每边不少于3个，适合大范围、全天候自动化监测。</td>
+                <td>执行通用监测频率，自动化监测可实现实时高频采集</td>
+                <td>GB 50497-2019 5.2.1</td>
+            </tr>
+            <tr>
+                <td>测斜监测</td>
+                <td>围护墙/土体深层水平位移</td>
+                <td>1. 监测点水平间距20m~60m，基坑每侧边监测点数目不应少于1个；<br>2. 测斜管埋深：围护墙内与墙入土深度相同，土体内不宜小于1.5倍基坑深度，管底需嵌入稳定土层。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.2</td>
+            </tr>
+            <tr>
+                <td>雨量计</td>
+                <td>施工区域降雨量</td>
+                <td>每个基坑工程至少布设1台，覆盖整个施工区域的降雨监测。</td>
+                <td>实时自动采集分钟级降雨量，汛期加密监测，同步关联地下水位变化分析</td>
+                <td>基坑工程环境监测通用要求</td>
+            </tr>
+            <tr>
+                <td>地下水位监测</td>
+                <td>基坑内/外地下水位</td>
+                <td>1. 基坑内：深井降水布在中央、相邻降水井中间；轻型井点布在中央、周边拐角；<br>2. 基坑外：沿基坑周边间距20m~50m，止水帷幕外侧约2m处布设；<br>3. 观测管底埋置在最低设计水位下3~5m，承压水单独布设监测孔。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.10</td>
+            </tr>
+            <tr>
+                <td>锚索拉力监测</td>
+                <td>锚索/锚杆轴力</td>
+                <td>1. 每层锚索监测点数量为该层锚索总数的1%~3%，基坑每边不应少于1根；<br>2. 各层监测点位置竖向上宜保持一致，测试点设置在锚头附近。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.6</td>
+            </tr>
+            <tr>
+                <td>应变计</td>
+                <td>混凝土结构应变、内力</td>
+                <td>1. 围护墙内力监测：竖直方向间距2~4m，弯矩极值处需布设，每个断面不少于1对传感器；<br>2. 支撑应变监测：与支撑轴力监测点共用，布置在两支点间1/3部位。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.3、5.2.4</td>
+            </tr>
+            <tr>
+                <td>钢筋计</td>
+                <td>钢筋内力、结构应力</td>
+                <td>1. 围护墙钢筋应力：与围护墙内力监测点共用，布置在受力较大部位；<br>2. 支撑钢筋应力：与支撑轴力监测点共用，每个截面按测试要求布设传感器。</td>
+                <td>执行通用仪器监测频率，异常情况加密</td>
+                <td>GB 50497-2019 5.2.3、5.2.4</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="note">更新时间：2026-04-17</p>
+</body>
+</html>
